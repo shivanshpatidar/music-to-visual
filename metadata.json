@@ -1,0 +1,8 @@
+{
+  "name": "Remix PrismBeat",
+  "description": "Real-time beat-synced disco music make super visualizer with according to the beats its visual choreography, 5 built-in demo tracks, and custom audio upload.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
